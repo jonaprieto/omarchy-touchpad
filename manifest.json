@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "jonaprieto.trackpad", "name": "Trackpad",
+  "version": "2.1.0", "author": "jonaprieto",
+  "description": "Adjust tracking, scrolling and multi-finger gestures",
+  "kinds": ["bar-widget"], "entryPoints": {"barWidget": "BarWidget.qml"},
+  "barWidget": {"displayName": "Trackpad", "description": "Touchpad settings", "category": "Tools", "allowMultiple": false, "defaultSection": "right"}
+}
